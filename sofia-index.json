@@ -1,132 +1,252 @@
 {
     "entries":  [
                     {
-                        "file":  "sofia-baba.mp3",
-                        "word":  "Bá, bá"
+                        "word":  "Bá, bá",
+                        "file":  "sofia-baba.mp3"
                     },
                     {
-                        "file":  "sofia-mama.mp3",
-                        "word":  "Má, má"
+                        "word":  "Má, má",
+                        "file":  "sofia-mama.mp3"
                     },
                     {
-                        "file":  "sofia-papa.mp3",
-                        "word":  "Pá, pá"
+                        "word":  "Pá, pá",
+                        "file":  "sofia-papa.mp3"
                     },
                     {
-                        "file":  "sofia-bebe.mp3",
-                        "word":  "Bê, bê"
+                        "word":  "Bê, bê",
+                        "file":  "sofia-bebe.mp3"
                     },
                     {
-                        "file":  "sofia-bibi.mp3",
-                        "word":  "Bi, bi"
+                        "word":  "Bi, bi",
+                        "file":  "sofia-bibi.mp3"
                     },
                     {
-                        "file":  "sofia-da.mp3",
-                        "word":  "Dá"
+                        "word":  "Dá",
+                        "file":  "sofia-da.mp3"
                     },
                     {
-                        "file":  "sofia-auau.mp3",
-                        "word":  "Au, au"
+                        "word":  "Miau",
+                        "file":  "sofia-miau.mp3"
                     },
                     {
-                        "file":  "sofia-miau.mp3",
-                        "word":  "Miau"
+                        "word":  "Muuu",
+                        "file":  "sofia-muuu.mp3"
                     },
                     {
-                        "file":  "sofia-muuu.mp3",
-                        "word":  "Muuu"
+                        "word":  "Piu, piu",
+                        "file":  "sofia-piupiu.mp3"
                     },
                     {
-                        "file":  "sofia-piupiu.mp3",
-                        "word":  "Piu, piu"
+                        "word":  "Mé, mé",
+                        "file":  "sofia-meme.mp3"
                     },
                     {
-                        "file":  "sofia-meme.mp3",
-                        "word":  "Mé, mé"
+                        "word":  "Coá, coá",
+                        "file":  "sofia-coacoa.mp3"
                     },
                     {
-                        "file":  "sofia-coacoa.mp3",
-                        "word":  "Coá, coá"
+                        "word":  "Oi",
+                        "file":  "sofia-oi.mp3"
                     },
                     {
-                        "file":  "sofia-oi.mp3",
-                        "word":  "Oi"
+                        "word":  "Tchau",
+                        "file":  "sofia-tchau.mp3"
                     },
                     {
-                        "file":  "sofia-tchau.mp3",
-                        "word":  "Tchau"
+                        "word":  "Mais",
+                        "file":  "sofia-mais.mp3"
                     },
                     {
-                        "file":  "sofia-mais.mp3",
-                        "word":  "Mais"
+                        "word":  "Não",
+                        "file":  "sofia-nao.mp3"
                     },
                     {
-                        "file":  "sofia-nao.mp3",
-                        "word":  "Não"
+                        "word":  "Sim",
+                        "file":  "sofia-sim.mp3"
                     },
                     {
-                        "file":  "sofia-sim.mp3",
-                        "word":  "Sim"
+                        "word":  "Mamãe",
+                        "file":  "sofia-mamae.mp3"
                     },
                     {
-                        "file":  "sofia-mamae.mp3",
-                        "word":  "Mamãe"
+                        "word":  "Papai",
+                        "file":  "sofia-papai.mp3"
                     },
                     {
-                        "file":  "sofia-papai.mp3",
-                        "word":  "Papai"
+                        "word":  "Onde está a água?",
+                        "file":  "sofia-ondeestaaagua.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaaagua.mp3",
-                        "word":  "Onde está a água?"
+                        "word":  "Onde está a bola?",
+                        "file":  "sofia-ondeestaabola.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaabola.mp3",
-                        "word":  "Onde está a bola?"
+                        "word":  "Onde está a banana?",
+                        "file":  "sofia-ondeestaabanana.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaabanana.mp3",
-                        "word":  "Onde está a banana?"
+                        "word":  "Onde está o cachorro?",
+                        "file":  "sofia-ondeestaocachorro.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaocachorro.mp3",
-                        "word":  "Onde está o cachorro?"
+                        "word":  "Onde está o gato?",
+                        "file":  "sofia-ondeestaogato.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaogato.mp3",
-                        "word":  "Onde está o gato?"
+                        "word":  "Onde está o urso?",
+                        "file":  "sofia-ondeestaourso.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaourso.mp3",
-                        "word":  "Onde está o urso?"
+                        "word":  "Onde está o carro?",
+                        "file":  "sofia-ondeestaocarro.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaocarro.mp3",
-                        "word":  "Onde está o carro?"
+                        "word":  "Onde está a maçã?",
+                        "file":  "sofia-ondeestaamaca.mp3"
                     },
                     {
-                        "file":  "sofia-ondeestaamaca.mp3",
-                        "word":  "Onde está a maçã?"
+                        "word":  "Muito bem!",
+                        "file":  "sofia-muitobem.mp3"
                     },
                     {
-                        "file":  "sofia-muitobem.mp3",
-                        "word":  "Muito bem!"
+                        "word":  "Oi! Vamos brincar juntos?",
+                        "file":  "sofia-oivamosbrincarjuntos.mp3"
                     },
                     {
-                        "file":  "sofia-oivamosbrincarjuntos.mp3",
-                        "word":  "Oi! Vamos brincar juntos?"
+                        "word":  "Bola",
+                        "file":  "sofia-bola.mp3"
                     },
                     {
-                        "file":  "sofia-bola.mp3",
-                        "word":  "Bola"
+                        "word":  "Água",
+                        "file":  "sofia-agua.mp3"
                     },
                     {
-                        "file":  "sofia-agua.mp3",
-                        "word":  "Água"
+                        "word":  "Banana",
+                        "file":  "sofia-banana.mp3"
                     },
                     {
-                        "file":  "sofia-banana.mp3",
-                        "word":  "Banana"
+                        "file":  "sofia-comer.mp3",
+                        "word":  "Comer"
+                    },
+                    {
+                        "file":  "sofia-beber.mp3",
+                        "word":  "Beber"
+                    },
+                    {
+                        "file":  "sofia-dormir.mp3",
+                        "word":  "Dormir"
+                    },
+                    {
+                        "file":  "sofia-brincar.mp3",
+                        "word":  "Brincar"
+                    },
+                    {
+                        "file":  "sofia-abrir.mp3",
+                        "word":  "Abrir"
+                    },
+                    {
+                        "file":  "sofia-fechar.mp3",
+                        "word":  "Fechar"
+                    },
+                    {
+                        "file":  "sofia-andar.mp3",
+                        "word":  "Andar"
+                    },
+                    {
+                        "file":  "sofia-correr.mp3",
+                        "word":  "Correr"
+                    },
+                    {
+                        "file":  "sofia-quero.mp3",
+                        "word":  "Quero"
+                    },
+                    {
+                        "file":  "sofia-ajuda.mp3",
+                        "word":  "Ajuda"
+                    },
+                    {
+                        "file":  "sofia-acabou.mp3",
+                        "word":  "Acabou"
+                    },
+                    {
+                        "file":  "sofia-vem.mp3",
+                        "word":  "Vem"
+                    },
+                    {
+                        "file":  "sofia-leite.mp3",
+                        "word":  "Leite"
+                    },
+                    {
+                        "file":  "sofia-pao.mp3",
+                        "word":  "Pão"
+                    },
+                    {
+                        "file":  "sofia-arroz.mp3",
+                        "word":  "Arroz"
+                    },
+                    {
+                        "file":  "sofia-suco.mp3",
+                        "word":  "Suco"
+                    },
+                    {
+                        "file":  "sofia-colher.mp3",
+                        "word":  "Colher"
+                    },
+                    {
+                        "file":  "sofia-copo.mp3",
+                        "word":  "Copo"
+                    },
+                    {
+                        "file":  "sofia-banho.mp3",
+                        "word":  "Banho"
+                    },
+                    {
+                        "file":  "sofia-xixi.mp3",
+                        "word":  "Xixi"
+                    },
+                    {
+                        "file":  "sofia-coco.mp3",
+                        "word":  "Cocô"
+                    },
+                    {
+                        "file":  "sofia-roupa.mp3",
+                        "word":  "Roupa"
+                    },
+                    {
+                        "file":  "sofia-sapato.mp3",
+                        "word":  "Sapato"
+                    },
+                    {
+                        "file":  "sofia-escovar.mp3",
+                        "word":  "Escovar"
+                    },
+                    {
+                        "file":  "sofia-querocomer.mp3",
+                        "word":  "Quero comer"
+                    },
+                    {
+                        "file":  "sofia-queroagua.mp3",
+                        "word":  "Quero água"
+                    },
+                    {
+                        "file":  "sofia-querobrincar.mp3",
+                        "word":  "Quero brincar"
+                    },
+                    {
+                        "file":  "sofia-querodormir.mp3",
+                        "word":  "Quero dormir"
+                    },
+                    {
+                        "file":  "sofia-meajuda.mp3",
+                        "word":  "Me ajuda"
+                    },
+                    {
+                        "file":  "sofia-queromais.mp3",
+                        "word":  "Quero mais"
+                    },
+                    {
+                        "file":  "sofia-vamospassear.mp3",
+                        "word":  "Vamos passear"
                     }
                 ],
     "format":  "fala-comigo-static-v1"
