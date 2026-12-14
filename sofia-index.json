@@ -1,0 +1,133 @@
+{
+    "entries":  [
+                    {
+                        "file":  "sofia-baba.mp3",
+                        "word":  "Bá, bá"
+                    },
+                    {
+                        "file":  "sofia-mama.mp3",
+                        "word":  "Má, má"
+                    },
+                    {
+                        "file":  "sofia-papa.mp3",
+                        "word":  "Pá, pá"
+                    },
+                    {
+                        "file":  "sofia-bebe.mp3",
+                        "word":  "Bê, bê"
+                    },
+                    {
+                        "file":  "sofia-bibi.mp3",
+                        "word":  "Bi, bi"
+                    },
+                    {
+                        "file":  "sofia-da.mp3",
+                        "word":  "Dá"
+                    },
+                    {
+                        "file":  "sofia-auau.mp3",
+                        "word":  "Au, au"
+                    },
+                    {
+                        "file":  "sofia-miau.mp3",
+                        "word":  "Miau"
+                    },
+                    {
+                        "file":  "sofia-muuu.mp3",
+                        "word":  "Muuu"
+                    },
+                    {
+                        "file":  "sofia-piupiu.mp3",
+                        "word":  "Piu, piu"
+                    },
+                    {
+                        "file":  "sofia-meme.mp3",
+                        "word":  "Mé, mé"
+                    },
+                    {
+                        "file":  "sofia-coacoa.mp3",
+                        "word":  "Coá, coá"
+                    },
+                    {
+                        "file":  "sofia-oi.mp3",
+                        "word":  "Oi"
+                    },
+                    {
+                        "file":  "sofia-tchau.mp3",
+                        "word":  "Tchau"
+                    },
+                    {
+                        "file":  "sofia-mais.mp3",
+                        "word":  "Mais"
+                    },
+                    {
+                        "file":  "sofia-nao.mp3",
+                        "word":  "Não"
+                    },
+                    {
+                        "file":  "sofia-sim.mp3",
+                        "word":  "Sim"
+                    },
+                    {
+                        "file":  "sofia-mamae.mp3",
+                        "word":  "Mamãe"
+                    },
+                    {
+                        "file":  "sofia-papai.mp3",
+                        "word":  "Papai"
+                    },
+                    {
+                        "file":  "sofia-ondeestaaagua.mp3",
+                        "word":  "Onde está a água?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaabola.mp3",
+                        "word":  "Onde está a bola?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaabanana.mp3",
+                        "word":  "Onde está a banana?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaocachorro.mp3",
+                        "word":  "Onde está o cachorro?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaogato.mp3",
+                        "word":  "Onde está o gato?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaourso.mp3",
+                        "word":  "Onde está o urso?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaocarro.mp3",
+                        "word":  "Onde está o carro?"
+                    },
+                    {
+                        "file":  "sofia-ondeestaamaca.mp3",
+                        "word":  "Onde está a maçã?"
+                    },
+                    {
+                        "file":  "sofia-muitobem.mp3",
+                        "word":  "Muito bem!"
+                    },
+                    {
+                        "file":  "sofia-oivamosbrincarjuntos.mp3",
+                        "word":  "Oi! Vamos brincar juntos?"
+                    },
+                    {
+                        "file":  "sofia-bola.mp3",
+                        "word":  "Bola"
+                    },
+                    {
+                        "file":  "sofia-agua.mp3",
+                        "word":  "Água"
+                    },
+                    {
+                        "file":  "sofia-banana.mp3",
+                        "word":  "Banana"
+                    }
+                ],
+    "format":  "fala-comigo-static-v1"
+}
